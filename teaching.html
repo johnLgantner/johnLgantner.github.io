@@ -4,185 +4,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Teaching | John Gantner</title>
-    <style>
-        
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f5f5f5;
-            margin: 0;
-            padding: 0;
-        }
 
-        /* Navigation Bar */
-        nav {
-            background-color: #333;
-            text-align: center;
-            padding: 15px;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            padding: 14px 20px;
-            margin: 0 10px;
-            display: inline-block;
-            font-size: 18px;
-        }
-        nav a:hover {
-            background-color: #575757;
-        }
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RWV7632QMC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-RWV7632QMC');
+    </script>
 
-       
-        .accordion {
-            width: 80%;
-            margin: 0 auto;
-            padding-top: 5px;
-        }
-
-        .accordion-button {
-            background-color: #333;
-            color: white;
-            padding: 14px;
-            text-align: left;
-            width: 100%;
-            border: none;
-            outline: none;
-            cursor: pointer;
-            font-size: 18px;
-            transition: 0.4s;
-        }
-
-        .accordion-button:hover {
-            background-color: #575757;
-        }
-
-        .accordion-content {
-            padding: 0 18px;
-            display: none;
-            overflow: hidden;
-            background-color: #f1f1f1;
-        }
-
-        iframe {
-            width: 100%;
-            height: 500px;
-            border: none;
-        }
-
-        /* Page Content */
-        .h1 h1 {
-            font-size: 25pt;
-            text-align: center;
-            margin-top: 70px;
-            margin-bottom: 0px;
-        }
-        .container {
-            text-align: Left;
-            padding-left: 50px;
-            padding-right:50px;
-            padding-bottom: 20px;
-        }
-
-        /* Responsive Design for Mobile */
-        @media (max-width: 480px) {
-            nav a {
-                display: block;
-                padding: 10px;
-            }
-            .container {
-                text-align: center;
-
-            }
-            .accordion {
-                width: 90%;
-            }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RWV7632QMC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-RWV7632QMC');
-</script>
-
 <body>
 
-    <!-- Navigation Bar -->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="cv.html">CV</a>
-        <a href="research.html">Research</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="contact.html">Contact Me</a>
-    </nav>
-
-    <!-- Main Content -->
-    <div class="h1">
-        <h1>Teaching</h1>
-    </div>
-    <div class="container">
-        <p>My teaching philosophy is rooted in the belief that Political Science provides students with the tools to critically analyze complex,
-        real-world events. I aim to foster a deep understanding of political motivations and interactions, whether in American politics, 
-        Comparative politics, or International Relations. Regardless of the course level, my primary goal is for students to grasp the 
-        foundational reasons behind political decisions and how these manifest in observable actions. I emphasize interactive learning, 
-        incorporating simulations that allow students to apply knowledge in real-world scenarios. This approach not only engages students 
-        but also provides a more inclusive environment for assessment, moving beyond rote memorization to meaningful, application-based 
-        evaluation.</p>
-
-        <p>I am committed to continually improving my teaching methods. I regularly seek feedback from students, peers, and through 
-        self-reflection to ensure my classes evolve and remain responsive to students’ needs. This openness to feedback and my dedication to 
-        adapting my approach help create an effective, inclusive, and dynamic classroom where students can thrive.</p>
-
-        <p>Included below are the syllabi of courses for which I served as the primary instructor:</p>
-    </div>
-
-    <!-- Accordion for Course Syllabi -->
-    <div class="accordion">
-        <button class="accordion-button">Introduction to International Relations</button>
-        <div class="accordion-content">
-            <iframe src="assets/PS230 - Syllabus - Gantner (Fall 2024).pdf" title="Introduction to International Relations Syllabus"></iframe>
+    <header class="masthead">
+        <div class="kicker">Department of Political Science · University of Kentucky</div>
+        <a class="title" href="index.html">John Gantner</a>
+        <div class="wrap" style="padding:0">
+            <nav class="site-nav rules" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="research.html">Research</a>
+                <a href="teaching.html" aria-current="page">Teaching</a>
+                <a href="cv.html">CV</a>
+                <a href="contact.html">Contact</a>
+            </nav>
         </div>
-        
-        <button class="accordion-button">Introduction to Political Analysis</button>
-        <div class="accordion-content">
-            <iframe src="assets/PS372 - Syllabus - Gantner (Spring 2024).pdf" title="Introduction to Political Analysis"></iframe>
-        </div>
-        
-        <!-- <button class="accordion-button">Advanced Topics in International Security</button>
-        <div class="accordion-content">
-            <iframe src="assets/advanced_security_syllabus.pdf" title="Advanced Topics in International Security Syllabus"></iframe>
-        </div> -->
-        
-        <!-- <button class="accordion-button">Quantitative Methods in Political Science</button>
-        <div class="accordion-content">
-            <iframe src="assets/quant_methods_syllabus.pdf" title="Quantitative Methods in Political Science Syllabus"></iframe>
-        </div> -->
-    </div>
+    </header>
 
-    <!-- Footer -->
-    <footer style="text-align: center; padding: 20px;">
-        <p>&copy; 2024 John Gantner. All rights reserved.</p>
+    <main class="wrap">
+
+        <section>
+            <h1 class="page-title">Teaching</h1>
+            <p>My teaching philosophy is rooted in the belief that Political Science provides students with the tools to critically analyze complex,
+                real-world events. I aim to foster a deep understanding of political motivations and interactions, whether in American politics,
+                Comparative politics, or International Relations. Regardless of the course level, my primary goal is for students to grasp the
+                foundational reasons behind political decisions and how these manifest in observable actions. I emphasize interactive learning,
+                incorporating simulations that allow students to apply knowledge in real-world scenarios. This approach not only engages students
+                but also provides a more inclusive environment for assessment, moving beyond rote memorization to meaningful, application-based
+                evaluation.</p>
+            <p>I am committed to continually improving my teaching methods. I regularly seek feedback from students, peers, and through
+                self-reflection to ensure my classes evolve and remain responsive to students’ needs. This openness to feedback and my dedication to
+                adapting my approach help create an effective, inclusive, and dynamic classroom where students can thrive.</p>
+        </section>
+
+        <section>
+            <h2>Courses Taught as Primary Instructor</h2>
+            <ul class="dash">
+                <li class="entry">
+                    <span class="label">PS 230 · Fall 2024</span>
+                    <h3 class="entry-title">Introduction to International Relations</h3>
+                    <details class="syllabus">
+                        <summary>Syllabus</summary>
+                        <p class="small-caps"><a href="assets/PS230 - Syllabus - Gantner (Fall 2024).pdf" target="_blank" rel="noopener">Open PDF in a new tab <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                        <div class="pdf-pages" data-src="assets/PS230 - Syllabus - Gantner (Fall 2024).pdf"></div>
+                    </details>
+                </li>
+                <li class="entry">
+                    <span class="label">PS 372 · Spring 2024</span>
+                    <h3 class="entry-title">Introduction to Political Analysis</h3>
+                    <details class="syllabus">
+                        <summary>Syllabus</summary>
+                        <p class="small-caps"><a href="assets/PS372 - Syllabus - Gantner (Spring 2024).pdf" target="_blank" rel="noopener">Open PDF in a new tab <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                        <div class="pdf-pages" data-src="assets/PS372 - Syllabus - Gantner (Spring 2024).pdf"></div>
+                    </details>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="rules"></div>
+        © 2026 John Gantner
     </footer>
 
-    <script>
-        var acc = document.getElementsByClassName("accordion-button");
-        for (var i = 0; i < acc.length; i++) {
-            acc[i].addEventListener("click", function() {
-                this.classList.toggle("active");
-                var content = this.nextElementSibling;
-                if (content.style.display === "block") {
-                    content.style.display = "none";
-                } else {
-                    content.style.display = "block";
-                }
-            });
-        }
-    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="pdf-view.js"></script>
 
 </body>
 </html>
-

@@ -4,134 +4,62 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research | John Gantner</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f5f5f5;
-            margin: 0;
-            padding: 0;
-        }
 
-        /* Navigation Bar */
-        nav {
-            background-color: #333;
-            text-align: center;
-            padding: 15px;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            padding: 14px 20px;
-            margin: 0 10px;
-            display: inline-block;
-            font-size: 18px;
-        }
-        nav a:hover {
-            background-color: #575757;
-        }
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RWV7632QMC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-RWV7632QMC');
+    </script>
 
-        /* Page Content */
-        .container {
-            text-align: left;
-            padding: 50px;
-            max-width: 800px;
-            margin: auto;
-            background-color: white;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            border-radius: 8px;
-        }
-        .container h1 {
-            font-size: 25pt;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .section {
-            margin-bottom: 30px;
-        }
-        .section h2 {
-            font-size: 22px;
-            color: #333;
-            border-bottom: 2px solid #ddd;
-            padding-bottom: 5px;
-            margin-bottom: 10px;
-        }
-        .section p {
-            line-height: 1.6;
-            margin-bottom: 10px;
-        }
-        .publication {
-            margin-bottom: 10px;
-        }
-        .publication a {
-            color: #0066cc;
-            text-decoration: none;
-        }
-        .publication a:hover {
-            text-decoration: underline;
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 20px;
-            margin-top: 50px;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 480px) {
-            nav a {
-                display: block;
-                padding: 10px;
-            }
-            .container {
-                padding: 20px;
-            }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RWV7632QMC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-RWV7632QMC');
-</script>
-
 <body>
 
-    <!-- Navigation Bar -->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="cv.html">CV</a>
-        <a href="research.html">Research</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="contact.html">Contact Me</a>
-    </nav>
-
-    <!-- Main Content -->
-    <div class="container">
-        <h1>Research</h1>
-
-        <!-- Research Interests -->
-        <div class="section">
-            <h2>Research Interests</h2>
-            <p>I focus on international relations, particularly the operational determinants of military strategy, peacekeeping effectiveness, 
-            and the role of foreign land ownership in national security. My work often employs spatial analysis and statistical modeling to 
-            explore these questions.</p>
+    <header class="masthead">
+        <div class="kicker">Department of Political Science · University of Kentucky</div>
+        <a class="title" href="index.html">John Gantner</a>
+        <div class="wrap" style="padding:0">
+            <nav class="site-nav rules" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="research.html" aria-current="page">Research</a>
+                <a href="teaching.html">Teaching</a>
+                <a href="cv.html">CV</a>
+                <a href="contact.html">Contact</a>
+            </nav>
         </div>
+    </header>
 
-        <!-- Current Projects -->
-        <div class="section">
+    <main class="wrap">
+
+        <section>
+            <h1 class="page-title">Research</h1>
+            <p>I focus on international relations, particularly the operational determinants of military strategy, peacekeeping effectiveness,
+                and the role of foreign land ownership in national security. My work often employs spatial analysis and statistical modeling to
+                explore these questions.</p>
+        </section>
+
+        <section>
             <h2>Current Projects</h2>
-            <p>My ongoing research includes:</p>
-            <ul>
+            <ul class="dash">
                 <li>Analyzing the proximity of Chinese-owned farms to U.S. military installations.</li>
                 <li>Exploring the role of terrain in shaping military strategies from 1815 to the present.</li>
                 <li>Evaluating the effectiveness of peacekeeping operations in reducing civilian violence through spatial methodologies.</li>
             </ul>
-        </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="rules"></div>
+        © 2026 John Gantner
+    </footer>
+
 </body>
 </html>
